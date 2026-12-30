@@ -2,7 +2,7 @@
 
 Juego para aprender lógica formal con deducción natural al estilo Fitch, con aspecto de consola portátil.
 
-**Jugar:** https://ontoterrorist.github.io/logica-advance/ · English version: https://ontoterrorist.github.io/logic-advance/
+**Jugar:** https://onto-studio.github.io/logica-advance/ · English version: https://onto-studio.github.io/logic-advance/
 
 Diez mundos, cada uno con teoría y retos:
 
